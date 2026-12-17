@@ -45,36 +45,52 @@ The Mathematics/
 
 ## Add a symbol
 
-On Windows (PowerShell), write a UTF-8 parameter file and call the script:
+### Option 1: write a parameter file and run the script (recommended on Windows)
+
+Create `scripts\_params.txt` with one value per line (UTF-8 without BOM).
+The seven lines must be in this order:
+
+```text
+slug
+symbol
+name_zh
+name_en
+category
+after_slug
+tags
+```
+
+Example (`scripts\_params.txt`):
+
+```text
+multiplication        
+×
+乘法                 
+Multiplication
+operations
+subtraction
+arithmetic,binary
+```
+
+Then run:
 
 ```powershell
-$lines = @(
-    "subtraction"
-    "−"
-    "减法"
-    "Subtraction"
-    "operations"
-    "addition"
-    "arithmetic,binary"
-)
-[System.IO.File]::WriteAllLines(
-    "scripts\_params.txt",
-    $lines,
-    (New-Object System.Text.UTF8Encoding($false))
-)
 bash scripts/new_page.sh --from-file scripts/_params.txt
 ```
 
-Or pass arguments directly (Git Bash / UTF-8 terminal):
+The script fills `TEMPLATE.md`, computes `order` automatically from `after_slug`, and rebuilds `index.md`.
+The parameter file is temporary and ignored by git (see `.gitignore`).
+
+### Option 2: pass arguments directly (Git Bash or UTF-8 terminal)
 
 ```bash
-bash scripts/new_page.sh subtraction "−" "减法" "Subtraction" operations addition "arithmetic,binary"
+bash scripts/new_page.sh multiplication "×" "乘法" "Multiplication" operations subtraction "arithmetic,binary"
 ```
 
-Or manually:
+### Option 3: manual copy
 
 ```powershell
-cp TEMPLATE.md symbols/operations/addition.md
+Copy-Item TEMPLATE.md symbols\operations\multiplication.md
 # edit front-matter (id, order, symbol, name_zh, name_en, category, tags)
 python scripts/build_index.py
 ```
