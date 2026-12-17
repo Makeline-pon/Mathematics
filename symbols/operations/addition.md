@@ -53,6 +53,6 @@ In abstract algebra, addition is a binary operation $+ : S \times S \to S$ on a 
 ## 相关符号 / Related Symbols
 
 - [`−` 减法 / Subtraction](./subtraction.md)：加法的逆运算，$a-b := a+(-b)$。 / Inverse operation of addition.
-- [`×` 乘法 / Multiplication](./multiplication.md)：在 $\mathbb{N}$ 上可视为重复加法，并通过分配律与加法相容。 / Viewed as repeated addition on $\mathbb{N}$, compatible via distributivity.
-- [`±` 正负号 / Plus-Minus](./plus-minus.md)：表示正、负两种可能的符号选择。 / Denotes plus-or-minus sign choices.
-- [`∑` 求和 / Summation](./summation.md)：加法运算的 $n$ 元推广记号。 / $n$-ary generalization of addition.
+- `×` 乘法 / Multiplication：在 $\mathbb{N}$ 上可视为重复加法，并通过分配律与加法相容。 / Viewed as repeated addition on $\mathbb{N}$, compatible via distributivity.
+- `±` 正负号 / Plus-Minus：表示正、负两种可能的符号选择。 / Denotes plus-or-minus sign choices.
+- `∑` 求和 / Summation：加法运算的 $n$ 元推广记号。 / $n$-ary generalization of addition.

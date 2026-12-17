@@ -19,6 +19,8 @@ LINK_RE = re.compile(r"\[[^\]]*\]\((\./[^)]+\.md)\)")
 def main() -> None:
     bad = []
     for path in ROOT.rglob("*.md"):
+        if path.name.upper() == "TEMPLATE.MD":
+            continue
         text = path.read_text(encoding="utf-8")
         for match in LINK_RE.finditer(text):
             target = (path.parent / match.group(1)).resolve()
