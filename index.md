@@ -16,5 +16,11 @@ Currently only the "Operations" category is included; other categories (relation
 |:---:|:---:|:---|:---|:---|
 | 10 | `+` | 加法 | Addition | [symbols/operations/addition.md](./symbols/operations/addition.md) |
 | 20 | `−` | 减法 | Subtraction | [symbols/operations/subtraction.md](./symbols/operations/subtraction.md) |
+| 30 | `×` | 乘法 | Multiplication | [symbols/operations/multiplication.md](./symbols/operations/multiplication.md) |
+| 40 | `÷` | 除法 | Division | [symbols/operations/division.md](./symbols/operations/division.md) |
+| 50 | `∑` | 求和 | Summation | [symbols/operations/summation.md](./symbols/operations/summation.md) |
+| 60 | `∏` | 求积 | Product | [symbols/operations/product.md](./symbols/operations/product.md) |
+| 70 | `±` | 正负号 | Plus-Minus | [symbols/operations/plus-minus.md](./symbols/operations/plus-minus.md) |
+| 80 | `mod` | 模运算 | Modulo | [symbols/operations/modulo.md](./symbols/operations/modulo.md) |
 
 <!-- INDEX:END -->

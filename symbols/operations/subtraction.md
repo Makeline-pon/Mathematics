@@ -50,5 +50,5 @@ For any numbers $a,b$, subtraction is defined by $a-b := a+(-b)$, i.e. adding th
 
 ## 相关符号 / Related Symbols
 
-- [`+` 加法 / Addition](./addition.md)：减法是加法的逆运算，$a-b := a+(-b)$。 / Subtraction is the inverse operation of addition.
-- `±` 正负号 / Plus-Minus：表示正、负两种可能的符号选择。 / Denotes plus-or-minus sign choices.
+- `+` [加法 / Addition](./addition.md)：减法是加法的逆运算，$a-b := a+(-b)$。 / Subtraction is the inverse operation of addition.
+- `±` [正负号 / Plus-Minus](./plus-minus.md)：表示正、负两种可能的符号选择。 / Denotes plus-or-minus sign choices.

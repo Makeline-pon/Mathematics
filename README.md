@@ -13,15 +13,22 @@ The Mathematics/
 ├── TEMPLATE.md
 ├── index.md
 ├── scripts/
+│   ├── _params.txt            # temporary, ignored by git
 │   ├── build_index.py
 │   ├── check_links.py
 │   ├── new_page.sh
 │   ├── push.ps1
-│   └── _params.txt            # temporary, ignored by git
+│   └── remove_page.sh
 └── symbols/
     └── operations/
         ├── addition.md
-        └── subtraction.md
+        ├── division.md
+        ├── modulo.md
+        ├── multiplication.md
+        ├── plus-minus.md
+        ├── product.md
+        ├── subtraction.md
+        └── summation.md
 ```
 
 ## Layout
@@ -31,6 +38,7 @@ The Mathematics/
 - `scripts/build_index.py` - scans symbol pages and rewrites `index.md`
 - `scripts/check_links.py` - verifies that all relative markdown links resolve
 - `scripts/new_page.sh` - creates a new symbol page from the template
+- `scripts/remove_page.sh` - deletes a symbol page and rebuilds `index.md`
 - `scripts/push.ps1` - rebuilds index, checks links, commits and pushes to GitHub
 - `symbols/<category>/<slug>.md` - one symbol per file
 
@@ -63,9 +71,9 @@ tags
 Example (`scripts\_params.txt`):
 
 ```text
-multiplication        
+multiplication
 ×
-乘法                 
+乘法
 Multiplication
 operations
 subtraction
@@ -102,8 +110,16 @@ No file needs to be renamed, so existing links stay valid.
 
 ## Remove
 
-Delete the file, run `python scripts/check_links.py` to find references that
-must be cleaned up, then run `python scripts/build_index.py`.
+Delete a page and refresh the index with the helper script:
+
+```powershell
+bash scripts/remove_page.sh <slug> [category]
+# example
+bash scripts/remove_page.sh multiplication operations
+```
+
+The script removes `symbols/<category>/<slug>.md`, rebuilds `index.md`, and then runs `check_links.py` to report references that still need cleanup.
+To do it manually, delete the file, run `python scripts/check_links.py`, clean up references, then run `python scripts/build_index.py`.
 
 ## Verify
 
