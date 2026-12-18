@@ -14,16 +14,16 @@ tags: [arithmetic, binary]
 
 | 项目 / Item | 内容 / Value |
 | :--- | :--- |
-| 符号 / Symbol | `×`（Unicode: U+00D7，LaTeX: `×`） |
+| 符号 / Symbol | `×`（Unicode: U+00D7，LaTeX: `\times`） |
 | 类型 / Type | 二元运算 / Binary operation |
 | 优先级 / Precedence | 高于加法 / Higher than addition |
 | 结合性 / Associativity | 左结合 / Left-associative |
 
 ## 形式定义 / Formal Definition
 
-在自然数上，乘法由递归定义：a · 0 = 0，a · S(b) = a · b + a。在一般代数结构中，乘法是集合 S 上的二元运算 · : S × S → S，满足结合律与单位元时，(S,·) 构成幺半群；若每个非零元素还有逆元，则构成群；若同时对加法满足分配律，则构成环或域。
+在自然数上，乘法由递归定义：a · 0 = 0，a · S(b) = a · b + a。在一般代数结构中，乘法是集合 S 上的二元运算 `· : S × S → S`；满足结合律与单位元时，(S, ·) 构成幺半群；若每个非零元素还有逆元，则构成群；若同时对加法满足分配律，则构成环或域。
 
-On natural numbers, multiplication is defined recursively by a · 0 = 0 and a · S(b) = a · b + a. In general algebraic structures, multiplication is a binary operation · : S × S → S; with associativity and identity, (S,·) is a monoid, and with inverses for nonzero elements it is a group. Together with addition and distributivity, it forms a ring or field.
+On natural numbers, multiplication is defined recursively by `a · 0 = 0` and `a · S(b) = a · b + a`. In general algebraic structures, multiplication is a binary operation `· : S × S → S`; with associativity and identity, (S, ·) is a monoid, and with inverses for nonzero elements it is a group. Together with addition and distributivity, it forms a ring or field.
 
 ## 读法 / Reading
 
@@ -33,9 +33,9 @@ On natural numbers, multiplication is defined recursively by a · 0 = 0 and a ·
 ## 示例 / Examples
 
 - 自然数 / Natural numbers：3 × 4 = 12
-- 整数 / Integers：(-2) × 3 = -6
-- 有理数 / Rationals：2/3 × 3/4 = 1/2
-- 复数 / Complex numbers：(a+bi)(c+di)=(ac-bd)+(ad+bc)i
+- 整数 / Integers：(−2) × 3 = −6
+- 有理数 / Rationals：(2/3) × (3/4) = 1/2
+- 复数 / Complex numbers：(a + bi)(c + di) = (ac − bd) + (ad + bc)i
 
 ## 代数性质 / Algebraic Properties
 
@@ -43,16 +43,15 @@ On natural numbers, multiplication is defined recursively by a · 0 = 0 and a ·
 | :--- | :--- | :--- |
 | 封闭性 / Closure | a · b ∈ S | 在相应数集或代数结构中封闭 / Closed in the given structure |
 | 交换律 / Commutativity | a · b = b · a | 在 ℝ、ℂ 中成立；矩阵乘法不成立 / Holds in ℝ, ℂ; fails for matrices |
-| 结合律 / Associativity | (a · b)· c = a·(b· c) | 运算顺序不影响结果 / Parentheses do not affect the result |
+| 结合律 / Associativity | (a · b) · c = a · (b · c) | 运算顺序不影响结果 / Parentheses do not affect the result |
 | 乘法单位元 / Identity | a · 1 = a | 1 为乘法幺元 / 1 is the multiplicative identity |
-| 乘法逆元 / Inverse | a · a⁻¹=1（a≠ 0） | 非零元素存在倒数 / Nonzero elements have reciprocals |
+| 乘法逆元 / Inverse | a · a⁻¹ = 1（a ≠ 0） | 非零元素存在倒数 / Nonzero elements have reciprocals |
 | 零因子 / Zero absorption | a · 0 = 0 | 零吸收一切 / Zero absorbs all elements |
-| 分配律 / Distributivity | a(b+c)=ab+ac | 与加法相容 / Compatible with addition |
-| 保序性 / Monotonicity | a≤ b,\ c>0 \Rightarrow ac≤ bc | 正数乘法保序 / Positive multiplication preserves order |
+| 分配律 / Distributivity | a(b + c) = ab + ac | 与加法相容 / Compatible with addition |
+| 保序性 / Monotonicity | a ≤ b，c > 0 ⇒ ac ≤ bc | 正数乘法保序 / Positive multiplication preserves order |
 
 ## 相关符号 / Related Symbols
 
 - `+` [加法 / Addition](./addition.md)：在 ℕ 上乘法可视为重复加法。 / Viewed as repeated addition on ℕ.
 - `−` [减法 / Subtraction](./subtraction.md)：乘法与减法通过分配律相容。 / Compatible with subtraction via distributivity.
-- `÷` [除法 / Division](./division.md)：乘法的逆运算，a ÷ b := a · b⁻¹（b≠ 0）。 / Inverse operation of multiplication.
-- `∏` [求积 / Product](./product.md)：乘法运算的 n 元推广记号。 / n-ary generalization of multiplication.
+- `÷` [除法 / Division](./division.md)：乘法的逆运算，a ÷ b := a · b⁻¹（b ≠ 0）。 / Inverse operation of multiplication.

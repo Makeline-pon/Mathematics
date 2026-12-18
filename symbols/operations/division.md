@@ -14,16 +14,16 @@ tags: [arithmetic, binary]
 
 | 项目 / Item | 内容 / Value |
 | :--- | :--- |
-| 符号 / Symbol | `÷`（Unicode: U+00F7，LaTeX: `÷` 或 `/`） |
+| 符号 / Symbol | `÷`（Unicode: U+00F7，LaTeX: `\div` 或 `/`） |
 | 类型 / Type | 二元运算 / Binary operation |
 | 优先级 / Precedence | 与乘法同级 / Same level as multiplication |
 | 结合性 / Associativity | 左结合 / Left-associative |
 
 ## 形式定义 / Formal Definition
 
-对任意 a 与 b ≠ 0，除法定义为 a ÷ b := a · b⁻¹，即乘以 b 的乘法逆元。除法不是独立的基本运算，而是乘法与取倒数运算的复合；因此它既不满足交换律也不满足结合律，且除数不能为零。
+对任意 a 与 b ≠ 0，除法定义为 `a ÷ b := a · b⁻¹`，即乘以 b 的乘法逆元。除法不是独立的基本运算，而是乘法与取倒数运算的复合；因此它既不满足交换律也不满足结合律，且除数不能为零。
 
-For any a and b ≠ 0, division is defined by a ÷ b := a · b⁻¹, i.e. multiplying by the multiplicative inverse of b. Division is not an independent primitive operation but the composition of multiplication with inversion; hence it is neither commutative nor associative, and the divisor must be nonzero.
+For any a and b ≠ 0, division is defined by `a ÷ b := a · b⁻¹`, i.e. multiplying by the multiplicative inverse of b. Division is not an independent primitive operation but the composition of multiplication with inversion; hence it is neither commutative nor associative, and the divisor must be nonzero.
 
 ## 读法 / Reading
 
@@ -34,8 +34,8 @@ For any a and b ≠ 0, division is defined by a ÷ b := a · b⁻¹, i.e. multip
 
 - 整数 / Integers：12 ÷ 4 = 3
 - 有理数 / Rationals：7/2 = 3.5
-- 有理数除法 / Rational division：2/3 ÷ \frac{4}{5} = 5/6
-- 复数 / Complex numbers：\frac{a+bi}{c+di} = \frac{(a+bi)(c-di)}{c^2+d^2}（c+di≠ 0）
+- 有理数除法 / Rational division：(2/3) ÷ (4/5) = 5/6
+- 复数 / Complex numbers：(a + bi)/(c + di) = ((a + bi)(c − di))/(c² + d²)（c + di ≠ 0）
 
 ## 代数性质 / Algebraic Properties
 
@@ -46,8 +46,8 @@ For any a and b ≠ 0, division is defined by a ÷ b := a · b⁻¹, i.e. multip
 | 与逆元的关系 / Inverse relation | a ÷ b = a · b⁻¹ | 除法由乘法定义 / defined via multiplication |
 | 除数限制 / Nonzero divisor | b ≠ 0 | 除以零无定义 / division by zero is undefined |
 | 单位元 / Identity | a ÷ 1 = a | 1 为右单位元 / right identity |
-| 分配律 / Distributivity | (a+b)÷ c = a÷ c + b÷ c | 右分配；左分配一般不成立 / right-distributive only |
-| 保序性 / Monotonicity | a≤ b,\ c>0 \Rightarrow a÷ c≤ b÷ c | 正除数保序 / positive divisor preserves order |
+| 分配律 / Distributivity | (a + b) ÷ c = a ÷ c + b ÷ c | 右分配；左分配一般不成立 / right-distributive only |
+| 保序性 / Monotonicity | a ≤ b，c > 0 ⇒ a ÷ c ≤ b ÷ c | 正除数保序 / positive divisor preserves order |
 
 ## 相关符号 / Related Symbols
 
