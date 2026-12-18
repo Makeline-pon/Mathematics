@@ -1,7 +1,10 @@
-# Math Symbols Binder
+# The Mathematics
 
-A loose-leaf style reference for mathematical symbols.
-One symbol per page, pages can be inserted, removed, or reordered at any time.
+A bilingual, loose-leaf knowledge base for mathematics.
+One page per symbol, entry, or topic; pages can be inserted, removed, or reordered at any time.
+
+中英双语数学知识活页库。
+每个符号、条目或主题一页，可随时插入、删除与重排。
 
 ## Project Structure
 
